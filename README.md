@@ -4,6 +4,7 @@ A small Bangla web app that tracks when papers expire in Bangladesh: tax token, 
 
 - No database, login or server. Each person's entries and photos stay in their own browser.
 - "ব্যাকআপ নিন" saves everything to one file; "ব্যাকআপ ফেরান" loads it on another device.
+- GoatCounter counts visits through one image request. It gets no entries or photos.
 - Reminders go through Google Calendar or a calendar file (.ics).
 
 Never commit a backup file here: it holds personal papers.
